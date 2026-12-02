@@ -1,0 +1,722 @@
+{
+ "title": "Elix Studio",
+ "subtitle": "Beyond The Brand",
+ "ratio": "1.77778",
+ "groups": {
+  "studio": "Studio & space",
+  "clothing": "Clothing & rails",
+  "guests": "Guests & DJ",
+  "details": "Logos & details",
+  "panel": "Panel talk"
+ },
+ "order": [
+  "studio",
+  "clothing",
+  "guests",
+  "details",
+  "panel"
+ ],
+ "items": [
+  {
+   "title": "Opening studio wide",
+   "meta": [
+    "01 \u00b7 C0399"
+   ],
+   "short": "01",
+   "id": "btb-01-c0399",
+   "group": "studio",
+   "kind": "video",
+   "dur": 5.76,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Clothing display by the window",
+   "meta": [
+    "06 \u00b7 C0337"
+   ],
+   "short": "06",
+   "id": "btb-06-c0337",
+   "group": "studio",
+   "kind": "video",
+   "dur": 6.24,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Elusiv display and guests",
+   "meta": [
+    "12 \u00b7 C0351"
+   ],
+   "short": "12",
+   "id": "btb-12-c0351",
+   "group": "studio",
+   "kind": "video",
+   "dur": 17.76,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Wide view across the studio",
+   "meta": [
+    "35 \u00b7 C0335"
+   ],
+   "short": "35",
+   "id": "btb-35-c0335",
+   "group": "studio",
+   "kind": "video",
+   "dur": 11.04,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Wide shot between white flashes",
+   "meta": [
+    "43 \u00b7 C0401"
+   ],
+   "short": "43",
+   "id": "btb-43-c0401",
+   "group": "studio",
+   "kind": "video",
+   "dur": 20.52,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Lit table lamp",
+   "meta": [
+    "49 \u00b7 C0458"
+   ],
+   "short": "49",
+   "id": "btb-49-c0458",
+   "group": "studio",
+   "kind": "video",
+   "dur": 7.68,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Mannequins and clothing rails",
+   "meta": [
+    "02 \u00b7 C0398"
+   ],
+   "short": "02",
+   "id": "btb-02-c0398",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 13.92,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Printed T-shirt on the rail",
+   "meta": [
+    "03 \u00b7 C0332"
+   ],
+   "short": "03",
+   "id": "btb-03-c0332",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 12.6,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Mannequin in the grey sweatshirt",
+   "meta": [
+    "09 \u00b7 C0404"
+   ],
+   "short": "09",
+   "id": "btb-09-c0404",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 16.64,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Circular logo on the jacket",
+   "meta": [
+    "10 \u00b7 C0349"
+   ],
+   "short": "10",
+   "id": "btb-10-c0349",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 0.48,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Folded printed garments",
+   "meta": [
+    "26 \u00b7 C0344"
+   ],
+   "short": "26",
+   "id": "btb-26-c0344",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 5.28,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Moving past a clothing rail",
+   "meta": [
+    "28 \u00b7 C0381"
+   ],
+   "short": "28",
+   "id": "btb-28-c0381",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Graphic T-shirt on display",
+   "meta": [
+    "29 \u00b7 C0331"
+   ],
+   "short": "29",
+   "id": "btb-29-c0331",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Blue shirt on the hanger",
+   "meta": [
+    "30 \u00b7 C0367"
+   ],
+   "short": "30",
+   "id": "btb-30-c0367",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Sweatshirt chest logo",
+   "meta": [
+    "33 \u00b7 C0354"
+   ],
+   "short": "33",
+   "id": "btb-33-c0354",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 2.4,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Sleeve lettering",
+   "meta": [
+    "34 \u00b7 C0358"
+   ],
+   "short": "34",
+   "id": "btb-34-c0358",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Bags and accessories on the table",
+   "meta": [
+    "36 \u00b7 C0333"
+   ],
+   "short": "36",
+   "id": "btb-36-c0333",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 6.24,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Clothing rail between white flashes",
+   "meta": [
+    "44 \u00b7 C0334"
+   ],
+   "short": "44",
+   "id": "btb-44-c0334",
+   "group": "clothing",
+   "kind": "video",
+   "dur": 13.2,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Conversation by the window",
+   "meta": [
+    "04 \u00b7 C0416"
+   ],
+   "short": "04",
+   "id": "btb-04-c0416",
+   "group": "guests",
+   "kind": "video",
+   "dur": 6.24,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "DJ at the decks",
+   "meta": [
+    "05 \u00b7 C0415"
+   ],
+   "short": "05",
+   "id": "btb-05-c0415",
+   "group": "guests",
+   "kind": "video",
+   "dur": 6.24,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Guests walking towards camera",
+   "meta": [
+    "07 \u00b7 C0413"
+   ],
+   "short": "07",
+   "id": "btb-07-c0413",
+   "group": "guests",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Two guests posing",
+   "meta": [
+    "08 \u00b7 C0394"
+   ],
+   "short": "08",
+   "id": "btb-08-c0394",
+   "group": "guests",
+   "kind": "video",
+   "dur": 12.0,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Camera viewfinder effect",
+   "meta": [
+    "11 \u00b7 C0375"
+   ],
+   "short": "11",
+   "id": "btb-11-c0375",
+   "group": "guests",
+   "kind": "video",
+   "dur": 12.48,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Guest lifting the Elix T-shirt",
+   "meta": [
+    "23 \u00b7 C0391"
+   ],
+   "short": "23",
+   "id": "btb-23-c0391",
+   "group": "guests",
+   "kind": "video",
+   "dur": 10.08,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Guest seated at the window table",
+   "meta": [
+    "25 \u00b7 C0379"
+   ],
+   "short": "25",
+   "id": "btb-25-c0379",
+   "group": "guests",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Guest browsing the rail",
+   "meta": [
+    "32 \u00b7 C0369"
+   ],
+   "short": "32",
+   "id": "btb-32-c0369",
+   "group": "guests",
+   "kind": "video",
+   "dur": 12.48,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Presenter and guest by the chair",
+   "meta": [
+    "41 \u00b7 C0387"
+   ],
+   "short": "41",
+   "id": "btb-41-c0387",
+   "group": "guests",
+   "kind": "video",
+   "dur": 14.28,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Guests talking by the windows",
+   "meta": [
+    "42 \u00b7 C0392"
+   ],
+   "short": "42",
+   "id": "btb-42-c0392",
+   "group": "guests",
+   "kind": "video",
+   "dur": 7.68,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Two guests by the barber setup",
+   "meta": [
+    "45 \u00b7 C0450"
+   ],
+   "short": "45",
+   "id": "btb-45-c0450",
+   "group": "guests",
+   "kind": "video",
+   "dur": 28.36,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Group talking by the window",
+   "meta": [
+    "47 \u00b7 C0457"
+   ],
+   "short": "47",
+   "id": "btb-47-c0457",
+   "group": "guests",
+   "kind": "video",
+   "dur": 3.36,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Two guests seated by the curtain",
+   "meta": [
+    "48 \u00b7 C0459"
+   ],
+   "short": "48",
+   "id": "btb-48-c0459",
+   "group": "guests",
+   "kind": "video",
+   "dur": 5.28,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Sponsor banner close-up",
+   "meta": [
+    "13 \u00b7 C0374"
+   ],
+   "short": "13",
+   "id": "btb-13-c0374",
+   "group": "details",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Beyond The Brand mirror",
+   "meta": [
+    "14 \u00b7 C0455"
+   ],
+   "short": "14",
+   "id": "btb-14-c0455",
+   "group": "details",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Printed artwork on the table",
+   "meta": [
+    "15 \u00b7 C0396"
+   ],
+   "short": "15",
+   "id": "btb-15-c0396",
+   "group": "details",
+   "kind": "video",
+   "dur": 6.72,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Steez mirror logo",
+   "meta": [
+    "16 \u00b7 C0360"
+   ],
+   "short": "16",
+   "id": "btb-16-c0360",
+   "group": "details",
+   "kind": "video",
+   "dur": 2.88,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Carmiar mirror logo",
+   "meta": [
+    "17 \u00b7 C0361"
+   ],
+   "short": "17",
+   "id": "btb-17-c0361",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.36,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Elusiv mirror logo",
+   "meta": [
+    "18 \u00b7 C0362"
+   ],
+   "short": "18",
+   "id": "btb-18-c0362",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.36,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Dolo One mirror logo",
+   "meta": [
+    "19 \u00b7 C0363"
+   ],
+   "short": "19",
+   "id": "btb-19-c0363",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Venture mirror logo",
+   "meta": [
+    "20 \u00b7 C0364"
+   ],
+   "short": "20",
+   "id": "btb-20-c0364",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.36,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Mirror wordmark",
+   "meta": [
+    "21 \u00b7 C0365"
+   ],
+   "short": "21",
+   "id": "btb-21-c0365",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Heart-shaped mirror logo",
+   "meta": [
+    "22 \u00b7 C0366"
+   ],
+   "short": "22",
+   "id": "btb-22-c0366",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Cards appearing on the tabletop",
+   "meta": [
+    "24 \u00b7 C0405"
+   ],
+   "short": "24",
+   "id": "btb-24-c0405",
+   "group": "details",
+   "kind": "video",
+   "dur": 24.0,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Number 24 sign",
+   "meta": [
+    "27 \u00b7 C0329"
+   ],
+   "short": "27",
+   "id": "btb-27-c0329",
+   "group": "details",
+   "kind": "video",
+   "dur": 3.84,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Etched Beyond The Brand lettering",
+   "meta": [
+    "31 \u00b7 C0359"
+   ],
+   "short": "31",
+   "id": "btb-31-c0359",
+   "group": "details",
+   "kind": "video",
+   "dur": 7.2,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Moving past the etched lettering",
+   "meta": [
+    "46 \u00b7 C0383"
+   ],
+   "short": "46",
+   "id": "btb-46-c0383",
+   "group": "details",
+   "kind": "video",
+   "dur": 4.8,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Closing Elix display and logo",
+   "meta": [
+    "50 \u00b7 C0382"
+   ],
+   "short": "50",
+   "id": "btb-50-c0382",
+   "group": "details",
+   "kind": "video",
+   "dur": 22.6,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Panel conversation 1",
+   "meta": [
+    "37 \u00b7 C0423"
+   ],
+   "short": "37",
+   "id": "btb-37-c0423",
+   "group": "panel",
+   "kind": "video",
+   "dur": 20.44,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Panel conversation 2",
+   "meta": [
+    "38 \u00b7 C0423"
+   ],
+   "short": "38",
+   "id": "btb-38-c0423",
+   "group": "panel",
+   "kind": "video",
+   "dur": 20.52,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Panel conversation 3",
+   "meta": [
+    "39 \u00b7 C0423"
+   ],
+   "short": "39",
+   "id": "btb-39-c0423",
+   "group": "panel",
+   "kind": "video",
+   "dur": 20.52,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  },
+  {
+   "title": "Panel conversation 4",
+   "meta": [
+    "40 \u00b7 C0423"
+   ],
+   "short": "40",
+   "id": "btb-40-c0423",
+   "group": "panel",
+   "kind": "video",
+   "dur": 20.52,
+   "audio": true,
+   "w": 3840,
+   "h": 2160
+  }
+ ],
+ "playbackRate": 1.1
+}
